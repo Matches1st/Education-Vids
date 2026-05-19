@@ -1,0 +1,6 @@
+{
+  "name": "Unblocked YouTube Viewer",
+  "description": "A minimal YouTube viewer designed to work seamlessly. Features a deep red theme, URL input, and distraction-free iframe playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
